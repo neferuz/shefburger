@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #191919;
+  --foreground: #ffffff;
+  --primary: #D85527;
+  --surface: #262626;
+  --surface-light: #2A2A2A;
+  --border: rgba(255, 255, 255, 0.08);
+  --muted: #94A3B8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #191919;
+    --foreground: #ffffff;
+    --primary: #D85527;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-manrope), Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .py-4\.5 {
+    padding-top: 1.125rem;
+    padding-bottom: 1.125rem;
+  }
+}
